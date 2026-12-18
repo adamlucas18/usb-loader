@@ -1,0 +1,520 @@
+{
+ "generated_from": "exact files under assets/",
+ "joetap": {
+  "label": "JoeTap",
+  "base": "assets/joetap/",
+  "wrapper": "jt flash drive",
+  "files": [
+   {
+    "path": "CoffeeSoftware",
+    "size": 18808372,
+    "sha256": "94ebb524fcd408fa29b9e61bdfe6fc28ed79b1698c3aacb51487c73167f5adf2"
+   },
+   {
+    "path": "MCS.bin",
+    "size": 97004,
+    "sha256": "3fa829e44d791e23f728d9acc4fb2b3a20bcde2836f4df249a787fe9c1e09145"
+   },
+   {
+    "path": "joetapproto_log.csv",
+    "size": 920,
+    "sha256": "99938ff5987dd4a16f28bde2a91a68521279a638e0edd8d1c5af0a938cf9f79d"
+   },
+   {
+    "path": "log.txt",
+    "size": 31486,
+    "sha256": "5517c0c648f847ed91fbfe2a9ad3501f643a192f1477c5df772c9be7636838c3"
+   }
+  ],
+  "count": 4,
+  "total_size": 18937782
+ },
+ "773": {
+  "label": "773 Display",
+  "base": "assets/773/",
+  "files": [
+   {
+    "path": "flavors/Barrilitos_Strawberry_Hibiscus.jpg",
+    "size": 50711,
+    "sha256": "3cd7e167dafc42d7a838e7ce77726fbbed68881c3a331836892658569e7adc8d"
+   },
+   {
+    "path": "flavors/Bazooka.jpg",
+    "size": 50164,
+    "sha256": "e3cbaa74f9b23cc2aa205a9206e0a294942e82a2c0cd95807520c3f25cd590ba"
+   },
+   {
+    "path": "flavors/Blank.jpg",
+    "size": 12272,
+    "sha256": "25fe95c232cee39540c8a91b03453c2d72b51713df113aa72bfa20ce5d9770ac"
+   },
+   {
+    "path": "flavors/Coca-Cola.jpg",
+    "size": 45809,
+    "sha256": "d35fbe3bed9718352c77dd645e80652e2622e8c696df4fdfeb873fedf749f846"
+   },
+   {
+    "path": "flavors/Crush_Vanilla_Float.jpg",
+    "size": 42884,
+    "sha256": "0f04253b778ba43625ef6fb41e3c18ed68d99b50f4dd961412ed3c954d0f1791"
+   },
+   {
+    "path": "flavors/Dr_Pepper.jpg",
+    "size": 45549,
+    "sha256": "36f38860d2b749586a3aed95de3588965d99658e5b032c032b93659fb37db425"
+   },
+   {
+    "path": "flavors/Fanta_Black_Cherry_Dessert_(with nutrition).jpg",
+    "size": 49928,
+    "sha256": "9e615037bc4a94cbc0ebb958c5ae86c3d28da7fb4b8523208f304443efe6e36d"
+   },
+   {
+    "path": "flavors/Fanta_Blood_Orange.jpg",
+    "size": 46040,
+    "sha256": "9f5ae2b8ef1a4edcc963c2f21fc6d70fcb15d10eebe521f9f725790e5f5b285d"
+   },
+   {
+    "path": "flavors/Fanta_Blue_Raspberry.jpg",
+    "size": 44691,
+    "sha256": "235bac5611d175917960455896387bdcc5acfa5c9c89b8219cc1dab763cecad9"
+   },
+   {
+    "path": "flavors/Fanta_Cherry_Limeade.jpg",
+    "size": 45950,
+    "sha256": "47484c5609e6ad2f85b6d253181a094ab7e1e457a05834be889117bd6d00ad5e"
+   },
+   {
+    "path": "flavors/Fanta_Cherry_Limeade_Dessert_(with nutrition).jpg",
+    "size": 47797,
+    "sha256": "23ed757256ae468a2df12c681496d326939cc9ec10f6d93685ef46e407286c79"
+   },
+   {
+    "path": "flavors/Fanta_Chili_Mango.jpg",
+    "size": 45581,
+    "sha256": "2a4b4024b9daded2308a39d25849434ddbf4d58fadda88914302b7176256423a"
+   },
+   {
+    "path": "flavors/Fanta_Grape.jpg",
+    "size": 45798,
+    "sha256": "c1386be0b1ce9708b8774c79a7121c992d9f678591ffa2cad588e028d7820777"
+   },
+   {
+    "path": "flavors/Fanta_Green_Apple.jpg",
+    "size": 47639,
+    "sha256": "b55e05e180e0668a65156a804df7c11258d0252f03f6c01614b7a406c9880cdf"
+   },
+   {
+    "path": "flavors/Fanta_Mango.jpg",
+    "size": 41431,
+    "sha256": "8f5fe18ddfc4f08d9a8949f65b6105234ad92940f1931cbcfd3f959dde3d7de6"
+   },
+   {
+    "path": "flavors/Fanta_Orange.jpg",
+    "size": 42273,
+    "sha256": "19844696393d23816d9ce391323472d06757300b4ff5b756e6c0315876a0fd73"
+   },
+   {
+    "path": "flavors/Fanta_Orange_Dream_Dessert_(with nutrition).jpg",
+    "size": 42325,
+    "sha256": "d26d1658750a584c6a03fe2010fe4c7350d87f91628845fd38733c7c1768b33d"
+   },
+   {
+    "path": "flavors/Fanta_Pina_Colada.jpg",
+    "size": 49472,
+    "sha256": "93018ab61627881b7473adc1004b321021ccfe321f5940a1a753a73351667805"
+   },
+   {
+    "path": "flavors/Fanta_Pineapple.jpg",
+    "size": 47828,
+    "sha256": "8d22cdd654a53c392c4c5ee41b819dccdf1ec633fd41e7bec3b53df4bf816837"
+   },
+   {
+    "path": "flavors/Fanta_Pineapple_Punch.jpg",
+    "size": 47698,
+    "sha256": "0b7cfab919912a70d4259ab3818ff9e8b2f0c9aa9b781657332eb820d09c2ed3"
+   },
+   {
+    "path": "flavors/Fanta_Scary_Black_Cherry.jpg",
+    "size": 46041,
+    "sha256": "5211fba27fbb266078ddb8cd13d55b6a6257857491eab50403ff7f7c4823626d"
+   },
+   {
+    "path": "flavors/Fanta_Strawberry_Citrus.jpg",
+    "size": 45248,
+    "sha256": "f5868f220ec66e17efa8ce0d08800ed8ec1c30bc0e153136db9eccc948d3265f"
+   },
+   {
+    "path": "flavors/Fanta_Strawberry_Lemonade.jpg",
+    "size": 43189,
+    "sha256": "26747efcc7843339310240fc4e4147793afb949309600ca613465e4cdf76a6a8"
+   },
+   {
+    "path": "flavors/Fanta_Watermelon.jpg",
+    "size": 43372,
+    "sha256": "537a582b3196544e80a363fe2ef4240371fae702990be26ba4c5cb86a53a0778"
+   },
+   {
+    "path": "flavors/Fanta_Watermelon_Delight_Dessert_(with nutrition).jpg",
+    "size": 42190,
+    "sha256": "be6ad6741483412a7f89d532976cc733848c716f23a20abb4eb3aad6935b8b82"
+   },
+   {
+    "path": "flavors/Fanta_Watermelon_Lime.jpg",
+    "size": 43651,
+    "sha256": "fc65af02614c073c89e709abf8f882c00e7445ecf5931a739eb1ecff0e3ebab7"
+   },
+   {
+    "path": "flavors/Fanta_Watermelon_Splash.jpg",
+    "size": 43985,
+    "sha256": "e0652b02bb7d0c1f472d8913c656f9cfe06e907ea9b9f158369097b6694bd519"
+   },
+   {
+    "path": "flavors/Fanta_Wild_Cherry.jpg",
+    "size": 49553,
+    "sha256": "b0c698593d8c064234f9316dff91e2c02bd0d106dbbe30671363c95d736634eb"
+   },
+   {
+    "path": "flavors/ICEE BLACK CHERRY_(773).jpg",
+    "size": 63873,
+    "sha256": "21c0f2ca95e2729df839280dee0d7b1ca82d6b06439d970cffb6d28822cec50e"
+   },
+   {
+    "path": "flavors/ICEE_Banana.jpg",
+    "size": 49353,
+    "sha256": "60f5a3531f2290e5f5ac80ef926f1e599eaeffd4c5c6ab9b6233e886fbd19b8b"
+   },
+   {
+    "path": "flavors/ICEE_Banana_(340x340_2021).jpg",
+    "size": 34549,
+    "sha256": "624d6566d3a9eb8b9212868f87627c048dc83d15ff4cdd38d5384665049432c2"
+   },
+   {
+    "path": "flavors/ICEE_Blackberry_Mint_Limeade.jpg",
+    "size": 45865,
+    "sha256": "0f4ac9498a61d50b121e4c3a3539b96fd3713cb672c6704ff6fd0136bdd0dbca"
+   },
+   {
+    "path": "flavors/ICEE_Blue_Raspberry.jpg",
+    "size": 49352,
+    "sha256": "c97372823a304cbf76bd665495a7bc3a6dd1329b8247a34fbc9655bcebdecfbb"
+   },
+   {
+    "path": "flavors/ICEE_Cherry.jpg",
+    "size": 45561,
+    "sha256": "47b5d34ac1839b166051af7e1e033215a2a79e661a7c01df807d481a90660fd4"
+   },
+   {
+    "path": "flavors/ICEE_Cherry_Lime.jpg",
+    "size": 45814,
+    "sha256": "0ecf6f990beff7af101b97355e285e1f31e2cc9dae3d6d6739179f074d524d5c"
+   },
+   {
+    "path": "flavors/ICEE_Cola.jpg",
+    "size": 50324,
+    "sha256": "ff9fc8630f6479987a9cdd3bf1181e88dc8da1774dc81a4f8cf40627924fdb36"
+   },
+   {
+    "path": "flavors/ICEE_Cotton_Candy.jpg",
+    "size": 43480,
+    "sha256": "7009602cfd820d9ad0e9351c2ee0f66ca3f770e4d543f4766210c97265cfbc75"
+   },
+   {
+    "path": "flavors/ICEE_Frose.jpg",
+    "size": 46972,
+    "sha256": "548bf20ccbe187675a7edb3936d06d00fa0bb6e160fe75e775bccedc85226e19"
+   },
+   {
+    "path": "flavors/ICEE_Frosted_Lemonade.jpg",
+    "size": 44284,
+    "sha256": "9cef5500260f7c5b44a8ddb6d5d7e29bbf7e66dc1ab5d285f5928a3661d68291"
+   },
+   {
+    "path": "flavors/ICEE_Ginger_Beer.jpg",
+    "size": 42765,
+    "sha256": "d24e515d62886438e92111711c6a0e03ce877fdfde214018ade7e2c989546ed4"
+   },
+   {
+    "path": "flavors/ICEE_Grape_(340x340_2021).jpg",
+    "size": 68064,
+    "sha256": "de7d58270c9fc17560c907d1b8dd49d06855a2041b8e21d87020cfa3599bed7d"
+   },
+   {
+    "path": "flavors/ICEE_Green_Apple.jpg",
+    "size": 44793,
+    "sha256": "9f2155c7d7e315114a87fb3782274059aec54f807ffb42375359d448f348f61e"
+   },
+   {
+    "path": "flavors/ICEE_Green_Apple_(340x340_2021).jpg",
+    "size": 79528,
+    "sha256": "b174462fb570b90a352b4fef1151618a34ee273d93d5b49f23d91ebca4aca0a7"
+   },
+   {
+    "path": "flavors/ICEE_Horchata.jpg",
+    "size": 43572,
+    "sha256": "091fba54827680fa574fe6126a41ccd2571ec24dae63c1f5816b25f5657a378c"
+   },
+   {
+    "path": "flavors/ICEE_Kiwi.jpg",
+    "size": 45365,
+    "sha256": "16e3d83427ac059ce383b18c3f896357d1648a7afd2bd11c8cec283198ab8bb3"
+   },
+   {
+    "path": "flavors/ICEE_Lemon.jpg",
+    "size": 44405,
+    "sha256": "e5ffbf62d18de09cc24bef012c6419891e9a10d496983489776a3df007fedb29"
+   },
+   {
+    "path": "flavors/ICEE_Lemon_Lime.jpg",
+    "size": 40964,
+    "sha256": "709fac57995a3d66a69421a292721255fa274fae597a22aad6772e2010c00943"
+   },
+   {
+    "path": "flavors/ICEE_Mango_Chili_Lime.jpg",
+    "size": 47346,
+    "sha256": "9089302a00e3968f491a4deffb83bc1eff22adbbe33d281d10790571a701cf8f"
+   },
+   {
+    "path": "flavors/ICEE_Mango_Pineapple_Orange.jpg",
+    "size": 42451,
+    "sha256": "1a84266e285e664932265a5d1decbcb1bf58624fd4b896e285aa0fd2fcde46e4"
+   },
+   {
+    "path": "flavors/ICEE_Margarita.jpg",
+    "size": 42511,
+    "sha256": "bd8e075655ef8e238dba7e3a3fcd47b41437e3a46ce7c5997c399ecc7ed727a2"
+   },
+   {
+    "path": "flavors/ICEE_Mermaid.jpg",
+    "size": 42033,
+    "sha256": "fd8749371721b6e9398b9ef06f3390cf4b3760f00f82df2542d587c10d7bd3af"
+   },
+   {
+    "path": "flavors/ICEE_Mojito.jpg",
+    "size": 49498,
+    "sha256": "146ef8bdc9de3a21d7bcc7ce69dd050566c6b70547a02f3be7885ef2164ebef4"
+   },
+   {
+    "path": "flavors/ICEE_Mule.jpg",
+    "size": 49968,
+    "sha256": "8198cd38a6b77df9e7f8409e4dd02159bc7c8cfa3be1b8e414ac0d25180029b6"
+   },
+   {
+    "path": "flavors/ICEE_Orange.jpg",
+    "size": 45771,
+    "sha256": "e3fca3f5d08b22ce0f7e6659ab8271da676a3a785b249596382e6561e4059617"
+   },
+   {
+    "path": "flavors/ICEE_Party_Punch.jpg",
+    "size": 50486,
+    "sha256": "f98a3d735a8748a6f1d525c016fcd175ef35b3a3a14f740afc60b48ee63cf4c0"
+   },
+   {
+    "path": "flavors/ICEE_Pina_Colada.jpg",
+    "size": 41224,
+    "sha256": "77793f825d32849c95b86969e254ee7c1288a15965d098d3f1cd929027b3ee14"
+   },
+   {
+    "path": "flavors/ICEE_Pina_Colada_(340x340_2021).jpg",
+    "size": 75141,
+    "sha256": "f22f208647e98dea900c36bac3282e15e8d950acb262442db09586c292fa1379"
+   },
+   {
+    "path": "flavors/ICEE_Pineapple_Orange.jpg",
+    "size": 43319,
+    "sha256": "d1f35ee7d7c7cdfb4f57b51878981a7ee46f973e35eeed3726d63eeaa613cf40"
+   },
+   {
+    "path": "flavors/ICEE_Pink_Horchata.jpg",
+    "size": 47295,
+    "sha256": "be67b12508738f739e998ea2765b7bc359e5c52a79c10de94f6181c98483f8ac"
+   },
+   {
+    "path": "flavors/ICEE_RED_WHITE_BOOM_(773).jpg",
+    "size": 20168,
+    "sha256": "892e5a72fce52eb4883c6713c4355b5662282abd143ce75f2e352fa10ff81199"
+   },
+   {
+    "path": "flavors/ICEE_Rose.jpg",
+    "size": 45987,
+    "sha256": "edda9ed8a934ba6217306eaa2473854d09976fe8908cfce2ac022615435e27ae"
+   },
+   {
+    "path": "flavors/ICEE_Sour_Apple.jpg",
+    "size": 50925,
+    "sha256": "c310834966c2bab47259c97d82f286a269e43b16a59b56131e082b8f0e73fedf"
+   },
+   {
+    "path": "flavors/ICEE_Sour_Grape.jpg",
+    "size": 45878,
+    "sha256": "578b3b556ece5711ca9d76b8c8f7dd23a37458a43045a23ae3b313801a5f3ad4"
+   },
+   {
+    "path": "flavors/ICEE_Strawberry.jpg",
+    "size": 46976,
+    "sha256": "2163c701b4a09e87284efb743a0dce060b17cf05519403dd2ab0e62c7742e018"
+   },
+   {
+    "path": "flavors/ICEE_Strawberry_Basil.jpg",
+    "size": 44013,
+    "sha256": "15cdec689c94f242d53f28fc98c25c911bfac351eb8999887cb301a577214d3d"
+   },
+   {
+    "path": "flavors/ICEE_Strawberry_Citrus.jpg",
+    "size": 45705,
+    "sha256": "967b1bc686224eb722b1031f9ef30587fc2415deead8990da720da66702df6b5"
+   },
+   {
+    "path": "flavors/ICEE_Strawberry_Lemonade.jpg",
+    "size": 47091,
+    "sha256": "099a2a747bf26eb2f21472b7d1bc5130ad8476697d5cf088f6308fe9d65fbdc1"
+   },
+   {
+    "path": "flavors/ICEE_Sugar_Free_Peach_Mango.jpg",
+    "size": 47495,
+    "sha256": "41f248caead122c8e38f532ba1865e70ca2fced740b8e2b834904e2c0253091f"
+   },
+   {
+    "path": "flavors/ICEE_Sugar_Plum.jpg",
+    "size": 41435,
+    "sha256": "9029f291c20afcab28d3395a9c70ea87541dce37a798b5230197e122672658b8"
+   },
+   {
+    "path": "flavors/ICEE_Watermelon.jpg",
+    "size": 45538,
+    "sha256": "5d87dff6869ca4e4c7f859e4d1abbb24541ea70192b4a2378d785f893ff8a7e2"
+   },
+   {
+    "path": "flavors/Minute_Maid_Frozen_Tropical.jpg",
+    "size": 42262,
+    "sha256": "0140f5cd714a4eefe6273e182709ace6eb3ff8e3c03bddec53c6aa8c9de9fe4a"
+   },
+   {
+    "path": "flavors/Minute_Maid_Lemonade-(773-340x340-72).jpg",
+    "size": 95689,
+    "sha256": "cca03f13560eb91b123a236a1d3f7b4b0d85c79de776cc8ea1d69321c3837db3"
+   },
+   {
+    "path": "flavors/Mountain_Dew.jpg",
+    "size": 48179,
+    "sha256": "4201eff13fa28b901afae7a752b32f1aba9dc23454f230554a7edd75117a1088"
+   },
+   {
+    "path": "flavors/Ring_Pop_Green_Apple_Watermelon.jpg",
+    "size": 50208,
+    "sha256": "94682bf5d11b30d1fe7d15f4c42cf4b779a3104ad3b81c8fb1502cf6398ffc20"
+   },
+   {
+    "path": "flavors/Ring_Pop_Sour_Green_Apple_Watermelon.jpg",
+    "size": 46912,
+    "sha256": "209d84be1b73c1f702fd828c69b729c6a5f3e7448cf60509183b8895763fe721"
+   },
+   {
+    "path": "flavors/Sprite.jpg",
+    "size": 44937,
+    "sha256": "7f3bfb1297b1e6fd8a2a3925a2e9a655da1f408c95f0f9ec56ef730a1cd601dd"
+   },
+   {
+    "path": "flavors/Warheads_Hotheads_Lava_Lime.jpg",
+    "size": 48678,
+    "sha256": "a54fd075f5839ae5b89428cf9fcbee2f7947a0267ce533d6f556dc127cf040ad"
+   },
+   {
+    "path": "flavors/Warheads_Hotheads_Molten_Mango.jpg",
+    "size": 47949,
+    "sha256": "c36ce546526a6ce985af7c4984899eea8e7a526115bccec469c32570281c1350"
+   },
+   {
+    "path": "flavors/Warheads_Hotheads_Piping_Hot_Pineapple.jpg",
+    "size": 48672,
+    "sha256": "af1e9aae1e78328d5a50dd93b573cd37cd444ff9a0197e26811375d6104b8553"
+   },
+   {
+    "path": "flavors/Warheads_Strawberry_Grape.jpg",
+    "size": 42722,
+    "sha256": "dc88d2835a4abbfdfd168771b89bf8a1e9a06453ad7b1a3502da03d670b24c03"
+   },
+   {
+    "path": "flavors/Warheads_Watermelon.jpg",
+    "size": 45813,
+    "sha256": "8a0c4cc3b771111265ce04e164f51bf58f1cdb064de5006996e35ff30df7eb8c"
+   },
+   {
+    "path": "overlays/barreloff.png",
+    "size": 5479,
+    "sha256": "1f873f7babbb5e946b409eece1c713d44c68808b530e9471cf772287a283ec6b"
+   },
+   {
+    "path": "overlays/defrosting.png",
+    "size": 5769,
+    "sha256": "e8939c2be1ca6b591561ef3c43fb76b45cd78adb046a334b700f26fff559e1f3"
+   },
+   {
+    "path": "overlays/notready.png",
+    "size": 5010,
+    "sha256": "043f7f5243e5aac786801e2a557570f0a9e2981fa85ed40d24ecfad016450f3e"
+   },
+   {
+    "path": "overlays/productout.png",
+    "size": 5789,
+    "sha256": "e7e5c4ad2f460920c6dfb1458266098a9a7f175b776e2aed77bbd850be000202"
+   },
+   {
+    "path": "videos/GC-ICEE-MachineVideo-Cropped (1).mp4",
+    "size": 24055285,
+    "sha256": "8906b25d28cceea35b6e255a127b7140abe54efa52ab6b65d6e453a03d7fba88"
+   },
+   {
+    "path": "videos/HOTHEADS_(1080x1540HB).mp4",
+    "size": 19283398,
+    "sha256": "0c83fec2c043ba34e019649f57eee66e783f0d127d088279892e339fd944a739"
+   },
+   {
+    "path": "videos/ICEE 7577 ICEE 1080x1540V.mp4",
+    "size": 26224086,
+    "sha256": "0846e5bf0597ff22d8b003ee131e6df4d0251bf76f7968908ef03ba7161f6ddd"
+   },
+   {
+    "path": "videos/ICEE-NEON-IN-THE-MOVIES-1080x1540.mp4",
+    "size": 11913634,
+    "sha256": "876d3fcb39a90add0934312995eb787c020191943b909581d1a2fa39573d7701"
+   },
+   {
+    "path": "videos/ICEE_Big_Cup_(563-773).mp4",
+    "size": 11596329,
+    "sha256": "e568add3c9cac9f01709014c4313192f1b1cf213f4c0dc713e742f3c83d06752"
+   },
+   {
+    "path": "videos/ICEE_Break_Thru_(563-773).mp4",
+    "size": 14126784,
+    "sha256": "187ef9dc1b4131fe46bae5e2a4e0b774ce6bd7c59a0e3d486db555eff616e28a"
+   },
+   {
+    "path": "videos/ICEE_Cine_Europe_(563-773).mp4",
+    "size": 21730333,
+    "sha256": "09e2f33df3195bee61b0dbb2fb0ee2c7604fd9be34b1552ebb9afeb66d25c85b"
+   },
+   {
+    "path": "videos/ICEE_Fanta_Desserts_(563-773).mp4",
+    "size": 15671592,
+    "sha256": "ea50d0f2189a83ec51e8fe221a5aa1ca5f5dddbdc13a73a8fc3d1428b8abb369"
+   },
+   {
+    "path": "videos/ICEE_Life_Cheers_(563-773).mp4",
+    "size": 9688676,
+    "sha256": "6673eb9a2042f25f3b4ee8dccfb05b01c0920321021f2d7e0e160b18f99e62eb"
+   },
+   {
+    "path": "videos/ICEE_Movie_Reel_(563-773HB).mp4",
+    "size": 87416356,
+    "sha256": "104e6538169fe9fe89c2fba8c3f648d0cd4832fd40ee62ad422252edf158a2bf"
+   }
+  ],
+  "count": 95,
+  "total_size": 245526747,
+  "counts": {
+   "flavors": 81,
+   "overlays": 4,
+   "videos": 10
+  }
+ }
+}
